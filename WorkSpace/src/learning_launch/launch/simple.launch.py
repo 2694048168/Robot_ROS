@@ -1,0 +1,31 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+'''
+@File: service_object_cilent.py
+@Python Version: 3.12.1
+@Author: Wei Li (Ithaca)
+@Email: weili_yzzcq@163.com
+@Blog: https://2694048168.github.io/blog/
+@Date: 2026-02-10
+@copyright Copyright (c) 2026 Wei Li
+@Description: ROS2 Launch启动脚本配置文件
+'''
+
+from launch import LaunchDescription # launch文件的描述类
+from launch_ros.actions import Node  # 节点启动的描述类
+
+
+# 自动生成launch文件的函数
+def generate_launch_description():             
+    # 返回launch文件的描述信息
+    return LaunchDescription([                 
+        Node(                                  # 配置一个节点的启动
+            package='learning_topic',          # 节点所在的功能包
+            executable='topic_helloworld_pub', # 节点的可执行文件
+        ),
+        Node(                                  # 配置一个节点的启动
+            package='learning_topic',          # 节点所在的功能包
+            executable='topic_helloworld_sub', # 节点的可执行文件名
+        ),
+    ])
