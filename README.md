@@ -8,6 +8,12 @@
 <summary> <span style="color:PeachPuff">Quick start to Install ROS2 and test the Develop Envs.</span> </summary>
 
 - 安装 Linux Ubuntu发行版本, 配置shell(zsh)环境和SSH工具
+```shell
+# 更新 Ubuntu 的国内镜像源
+# VM 虚拟机无法全屏问题
+sudo apt install open-vm-tools-desktop
+sudo reboot
+```
 - 执行 **ROS_Install.sh** 脚步安装 ROS2
 - ROS2 安装环境验证测试
 ```shell
